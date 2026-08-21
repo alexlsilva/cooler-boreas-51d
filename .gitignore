@@ -1,0 +1,16 @@
+# Rust build artifacts
+boreas-driver/target/
+
+# OpenCode config
+.opencode/
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
